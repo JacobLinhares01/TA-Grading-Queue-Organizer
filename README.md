@@ -20,7 +20,7 @@ Dark green: final sorted queue
 Bar length shows how late a submission is, so a sorted queue looks like a staircase. A plain-English sentence under the animation explains every step.
 
 ## Demo
-[Watch the demo](TestRun.mp4)
+[Video Representation (click View Raw)](TestRun.mp4)
 
 ## Problem Breakdown & Computational Thinking
 ```mermaid
