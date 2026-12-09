@@ -74,7 +74,7 @@ https://ta-grading-queue-organizer-6bjw.onrender.com/
 ## Author & Acknowledgment
 - Author: Jacob Linhares
 - Libraries: [Gradio](https://www.gradio.app/), Python standard library.
-- AI use (Level 4): https://claude.ai/share/a373b282-b4ce-4809-898f-291628f718f4 .
+- AI use (Level 4): https://claude.ai/share/a373b282-b4ce-4809-898f-291628f718f4.
       Changes:
           - the removal of os from the system
           - the commenting of code
