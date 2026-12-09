@@ -9,7 +9,7 @@ Data type: each submission is a dict
 The queue is a Python list of these dicts.
 No sorted(), list.sort(), min(), max() etc. is used for the sorting itself.
 """
-import os
+
 import random
 import re
 from datetime import datetime, timedelta
@@ -416,4 +416,4 @@ with gr.Blocks(title="TA Grading Queue Organizer") as demo:
     speed.change(lambda s: gr.Timer(value=s), [speed], [timer])
 
 if __name__ == "__main__":
-    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
+    build_ui().launch(server_name="0.0.0.0")
