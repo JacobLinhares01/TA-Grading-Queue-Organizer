@@ -20,7 +20,7 @@ Dark green: final sorted queue
 Bar length shows how late a submission is, so a sorted queue looks like a staircase. A plain-English sentence under the animation explains every step.
 
 ## Demo
-_Add screenshot / GIF / video here: `docs/demo.gif`_
+[Watch the demo](TestRun.mp4)
 
 ## Problem Breakdown & Computational Thinking
 ```mermaid
@@ -54,14 +54,11 @@ Hidden:
 Data types: a queue is a Python `list` of `dict`s; `submitted_at` is a `datetime`. Data is generated randomly; new records always start at the end of the list.
 
 ## Steps to Run
-
+Either generate or manually input the information needed to merge sort and click play
 ## Render Link
-_Paste your deployed link here._
-Render settings: Build command `pip install -r requirements.txt`, Start command `python app.py` (the app reads Render's `PORT` variable automatically).
+https://ta-grading-queue-organizer-6bjw.onrender.com/
 
 ## Testing
-Automated: `pytest` (8 tests, all passing). Manual UI tests: _fill in with your own screenshots._
-
 | Test | Expected | Actual |
 |---|---|---|
 | Empty queue | Returns `[]`, "queue is empty" message | ✅ |
@@ -72,10 +69,15 @@ Automated: `pytest` (8 tests, all passing). Manual UI tests: _fill in with your 
 | 50 random queues vs `sorted()` | Identical order, input list not modified | ✅ |
 | Every animation frame | Is a permutation (no item lost or duplicated) | ✅ |
 | Manual add: empty ID / bad date `10/12/2026` / `noextension` | Helpful error, queue unchanged | ✅ |
-| Add past 30 items (UI) | "Queue limit" message | _verify in UI_ |
+| Add past 30 items (UI) | "Queue limit" message | ✅ |
 
 ## Author & Acknowledgment
 - Author: Jacob Linhares
 - Libraries: [Gradio](https://www.gradio.app/), Python standard library.
-- AI use (Level 4): _describe how you used Claude, e.g. "Claude generated the initial structure of app.py and tests; I reviewed, tested and modified …"_.
+- AI use (Level 4): https://claude.ai/share/a373b282-b4ce-4809-898f-291628f718f4 .
+      Changes:
+          - the removal of os from the system
+          - the commenting of code
+          - the implantation for the video in the Readme doc
+          - changed some of the text in the Readme doc
 - Concept reference: VisuAlgo sorting visualizations.
